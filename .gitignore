@@ -1,0 +1,37 @@
+# ============================================
+# 移动吸尘机器人（上传版） .gitignore
+# ============================================
+
+# ---- ROS2 / colcon 编译产物 ----
+build/
+install/
+log/
+COLCON_IGNORE
+*.egg-info/
+__pycache__/
+*.pyc
+
+# ---- Keil / STM32 编译产物 ----
+OBJ/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.o
+*.crf
+*.d
+*.axf
+*.map
+*.lnp
+*.lst
+*.dep
+*.iex
+*.bak
+JLinkLog.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# ---- Office 临时文件 ----
+~$*
+
+# ---- 编辑器个人配置 ----
+.vscode/
